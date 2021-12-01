@@ -1,5 +1,3 @@
-# Deployment Guide
-
 Below are instructions for deploying this application on either a self hosted solution, or a cloud VPS.
 
 **Requirements**: A GNU/Linux Distro, in this guide I will be using Ubuntu 20.04 on DigitalOcean.
