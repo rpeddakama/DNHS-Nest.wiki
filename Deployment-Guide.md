@@ -10,3 +10,80 @@ Below are instructions for deploying this application on either a self hosted so
 6. Run the jar file in the background using `nohup java -jar <your_app_name>-<your_app_version>.jar > log.txt 2>&1 &`
 7. Create a new Nginx site config to reverse proxy `localhost:8080` to port `80`.
 8. Restart Nginx, and verify the site is working by visiting: `<VPS Public IP>:80`
+
+Nginx Config:
+```
+server {
+    server_name www.dnhsnest.tk;
+    return 301 https://dnhsnest.tk$request_uri;
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/www.dnhsnest.tk/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/www.dnhsnest.tk/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+
+	server_name dnhsnest.tk;
+
+	location / {
+		proxy_pass http://127.0.0.1:8080;
+	}
+
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/dnhsnest.tk/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/dnhsnest.tk/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = dnhsnest.tk) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+	listen 80 default_server;
+	listen [::]:80 default_server;
+
+	server_name dnhsnest.tk www.dnhsnest.tk;
+    return 404; # managed by Certbot
+
+
+}
+server {
+    if ($host = www.dnhsnest.tk) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name www.dnhsnest.tk;
+    listen 80;
+    return 404; # managed by Certbot
+
+
+}
+```
+
+Service File: 
+```
+[Unit]
+Description=DNHS Nest
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=ubuntu
+ExecStart=java -cp /home/ubuntu/Tri-2-CSA-Project/target/serving-web-content-0.0.1-SNAPSHOT.jar com.example.sping_portfolio.Main
+
+[Install]
+WantedBy=multi-user.target
+```
