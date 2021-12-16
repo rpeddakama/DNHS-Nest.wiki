@@ -1,0 +1,4 @@
+- You are given the option to work with either in your own branch or direct commits into the master branch 
+- If you create your own branch, you are given the freedom to work at your own pace and only do a pull request when you need reviewers and are ready to merge the code in master
+- However, if you decide to code directly in the master branch, you must discuss with other group managers and ensure that you are working on files that nobody else is working on
+- This will ensure that there are no errors and merge conflicts when the code is pushed, creating a smooth process for everyone
