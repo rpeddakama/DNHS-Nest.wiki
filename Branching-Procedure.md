@@ -1,0 +1,5 @@
+- First, make a new branch on GitHub and name it based on the task you are using it to create
+- Once you finish, commit and push the code to your branch 
+- Create a pull request so the code can be reviewed by others in your team 
+- Then, add reviewers so other members in your team can verify that the code works and will not interfere with other files and code worked on by group 
+- Once it is accepted, your functioning code will be merged into the master branch
