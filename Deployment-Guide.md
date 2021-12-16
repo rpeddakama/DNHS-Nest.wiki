@@ -11,7 +11,7 @@ Below are instructions for deploying this application on either a self hosted so
 7. Create a new Nginx site config to reverse proxy `localhost:8080` to port `80`.
 8. Restart Nginx, and verify the site is working by visiting: `<VPS Public IP>:80`
 
-Nginx Config:
+### Nginx Config:
 ```
 server {
     server_name www.dnhsnest.tk;
@@ -70,7 +70,7 @@ server {
 }
 ```
 
-Service File: 
+### Service File: 
 ```
 [Unit]
 Description=DNHS Nest
