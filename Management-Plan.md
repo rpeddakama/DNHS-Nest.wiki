@@ -1,6 +1,6 @@
 # Github Admins Policy Document
-Group - Rugged Boys - Arnav, Rishi, Raadwan, Alvin
-Github Admin: Arnav Palkhiwala
+Group - Rugged Boys - Arnav, Rishi, Raadwan, Alvin, Paul
+#Github Admin: Arnav Palkhiwala
 AP CSA Period 2
 
 - We have started the GitHub project and configured it properly so it is now running on our local hosts. In order to make sure we do not commit files that should not be in version control, we did create a .gitignore, and this will make it much easier for us as programmers. To add on, there are no .idea files left now in the GitHub repository itself. 
