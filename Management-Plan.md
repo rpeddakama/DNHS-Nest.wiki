@@ -12,4 +12,4 @@ AP CSA Period 2
 - Then we will have the members whose commits are conflicting discuss the features they added and what code they have in common. 
 - This code will be removed and made sure it only occurs once, and if there are many errors, additional code will be removed. 
 - Therefore, these members will have to go back into their branches and recode some part of their feature to this time make sure this is no conflict. 
- 
+- Branches are not mandatory and as long as you are working on your own file, then it is fine but work to make sure there are no run time errors and merge conflcits
