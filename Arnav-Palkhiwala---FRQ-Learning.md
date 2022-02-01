@@ -11,7 +11,7 @@ FRQ 3:
 FRQ 4:
 - Learned how to use different variables as counters and adjust the setting of them based on situation
 - charAt gives a specific character of a String at an index
-- If statements can check with > and <
+- If statements can check with > and < 
 
 FRQ 5: 
 - toString can print out everything you need and make sure to add this.variable to initialize the constructor
