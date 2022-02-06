@@ -6,6 +6,8 @@ Input is Available for **FRQ 9**, and **FRQ 10**, just run Main.java and Replit 
 
 All FRQs and relevant files are located within their own folder on Replit.
 
+FRQ Source is also found on Github: [Github Link](https://github.com/rpeddakama/Tri-2-CSA-Project/tree/master/src/main/java/com/example/sping_portfolio/FRQs/Alvin)
+
 ## FRQ 2
 * FRQ2 introduced basic programming concepts, such as writing methods and printing variables. Good introduction for what is to come in subsequent FRQs.
 * Introduced using external methods, aka. the Math library in Java.
