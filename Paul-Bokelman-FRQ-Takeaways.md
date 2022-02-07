@@ -1,6 +1,7 @@
 # FRQ Takeaways
 
 [link to all frqs](https://replit.com/@PaulBokelman/all-frqs#Main.java)
+[comparision](https://docs.google.com/document/d/1dcAemrK8XvDKxeqsp99tS1Dm4aScMHAMlAmE2Yv9ue4/edit)
 **FRQ5 Question 1 & 2 have input the rest are just showcasing code**
 
 ## FRQ 2
