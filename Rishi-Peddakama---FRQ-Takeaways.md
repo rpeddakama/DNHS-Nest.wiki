@@ -14,6 +14,7 @@ Frq 4:
 - Using variables to store values such as quantity
 - Practiced using charAt function to get the character at a certain index in a string (0-based indexing)
 - Numerical operators in if statements
+
 ![image](https://user-images.githubusercontent.com/55494721/152712745-ee532717-67b3-4736-823a-36b692028662.png)
 
 Frq 5:
@@ -31,6 +32,7 @@ Frq 7:
 - Arraylist functions (add, remove)
 - Strings: substrings and concatenations
 - String arrays
+
 ![image](https://user-images.githubusercontent.com/55494721/152712523-40e682ec-09a5-4d1b-80b9-b372f1e00890.png)
 
 Frq 8:
