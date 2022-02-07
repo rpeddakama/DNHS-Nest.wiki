@@ -7,44 +7,7 @@
 
 My biggest takeaway in FRQ2 was actually learning about the basic structure of Java files and how they are layed out. Because I did this FRQ very early into the trimester I had very minimal understanding of how object oriented programming worked and this helped me understand that in a very basic way.
 
-__Light Sequence__
-
-```java
-public class LightSequence {
-    String sequence;
-    public String toString() {
-        return sequence;
-    }
-    public LightSequence(String sequence) {
-        this.sequence = sequence;
-    }
-    public String insertSegment(String segment, int ind) {
-        String newSequence = "";
-        for (int i = 0; i < segment.length(); i++) {
-            if (i == ind) {
-                newSequence = segment.substring(0, ind) + segment + segment.substring(ind, segment.length() - 1);
-            }
-
-        }
-        return newSequence;
-    }
-    public void changeSequence(String newSequence) {
-        sequence = newSequence;
-    }
-}
-
-class RunLightSequence {
-    public static void run() {
-        LightSequence show = new LightSequence("0101 0101 0101");
-        System.out.println("Display");
-        show.changeSequence("0011 0011 0011");
-        String resultSeq = show.insertSegment("1111 1111", 4);
-        String previousSequence = show.toString();
-        String newSeq = previousSequence.replaceFirst("11", "");
-        double result = Math.sqrt(1*1 + 2*2);
-    }
-}
-```
+![OOP](https://dotnettutorials.net/wp-content/uploads/2020/08/Object-Oriented-Programming-in-Java.png)
 
 ## FRQ 3
 
