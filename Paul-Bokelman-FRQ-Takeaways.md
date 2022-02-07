@@ -7,6 +7,45 @@
 
 My biggest takeaway in FRQ2 was actually learning about the basic structure of Java files and how they are layed out. Because I did this FRQ very early into the trimester I had very minimal understanding of how object oriented programming worked and this helped me understand that in a very basic way.
 
+__Light Sequence__
+
+```java
+public class LightSequence {
+    String sequence;
+    public String toString() {
+        return sequence;
+    }
+    public LightSequence(String sequence) {
+        this.sequence = sequence;
+    }
+    public String insertSegment(String segment, int ind) {
+        String newSequence = "";
+        for (int i = 0; i < segment.length(); i++) {
+            if (i == ind) {
+                newSequence = segment.substring(0, ind) + segment + segment.substring(ind, segment.length() - 1);
+            }
+
+        }
+        return newSequence;
+    }
+    public void changeSequence(String newSequence) {
+        sequence = newSequence;
+    }
+}
+
+class RunLightSequence {
+    public static void run() {
+        LightSequence show = new LightSequence("0101 0101 0101");
+        System.out.println("Display");
+        show.changeSequence("0011 0011 0011");
+        String resultSeq = show.insertSegment("1111 1111", 4);
+        String previousSequence = show.toString();
+        String newSeq = previousSequence.replaceFirst("11", "");
+        double result = Math.sqrt(1*1 + 2*2);
+    }
+}
+```
+
 ## FRQ 3
 
 Each question in FRQ3 taught me something new. The first question about drawing a square on the grid helped me greater understand the mathematical operators in Java and helped me think about the problem on a more technical level. This FRQ question also helped me get started and understand the `Math` helper class in Java. The second question in the FRQ was the RSVP question. This question really just refined my logical conditioning understanding in the world of Java and was overall pretty simple for me to complete.
