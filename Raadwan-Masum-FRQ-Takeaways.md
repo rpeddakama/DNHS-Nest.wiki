@@ -1,11 +1,10 @@
-### [**ALL FRQs**](https://replit.com/@SamosaSauce/AP-Computer-Science-A-FRQs#Main.java)
-
 ## Usage
+### [**ALL FRQs CAN BE FOUND HERE**](https://replit.com/@SamosaSauce/AP-Computer-Science-A-FRQs#Main.java)
 After hitting the green `Run` button, you will be prompted with a selection menu in the CLI:
 
 ![](https://i.ibb.co/23Rj7Km/asdfgasfhasfdhfdh.png)
 
-Select the FRQ you would like to run and follow the directions that follow.
+Select the FRQ you would like to run and follow the directions.
 
 ## Takeaways
 
