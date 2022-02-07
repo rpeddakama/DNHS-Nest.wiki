@@ -7,15 +7,28 @@
 
 My biggest takeaway in FRQ2 was actually learning about the basic structure of Java files and how they are layed out. Because I did this FRQ very early into the trimester I had very minimal understanding of how object oriented programming worked and this helped me understand that in a very basic way.
 
+_OOP in Java_
 ![OOP](https://dotnettutorials.net/wp-content/uploads/2020/08/Object-Oriented-Programming-in-Java.png)
 
 ## FRQ 3
 
 Each question in FRQ3 taught me something new. The first question about drawing a square on the grid helped me greater understand the mathematical operators in Java and helped me think about the problem on a more technical level. This FRQ question also helped me get started and understand the `Math` helper class in Java. The second question in the FRQ was the RSVP question. This question really just refined my logical conditioning understanding in the world of Java and was overall pretty simple for me to complete.
 
+
+_Conditions in Java_
+![Conditions](https://media.geeksforgeeks.org/wp-content/uploads/20191118171408/If-statement-GeeksforGeeks1.jpg)
+
+_Math operators in Java_
+![operators](https://media.geeksforgeeks.org/wp-content/uploads/20211203114825/arithmeticoperators.png)
+
+_Math class in Java_
+![Math Class](https://media.geeksforgeeks.org/wp-content/uploads/java.math-class-methods1.png)
+
 ## FRQ 4
 
 FRQ4 was a very important FRQ for me because it finally forced me to use a constructor and actually understand what it did. This FRQ also helped me understand the best practices when writing methods and static variables/methods.
+
+![image](https://media.geeksforgeeks.org/wp-content/uploads/Constructor-Chaining-In-Java1.png)
 
 ## FRQ 5
 
