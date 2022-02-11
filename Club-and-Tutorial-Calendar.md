@@ -1,0 +1,10 @@
+By: Rishi + Arnav
+
+Ideation:
+* Goal is to create an interactive page where users (teachers and clubs in this case) can fill out some form that gets approved and places their information on the website then
+* There will be some calendar implemented that has the ability to be easily updated and nicely displays all of the times for both club meetings and teachers' tutorial schedules
+
+Technical Plans:
+* A database can be used in order to store all of this information that people upload onto the website
+* Ideally, Google Calendar will be able to be embedded into the website in order to easily organize all of the timings and calendar information
+* We will use Figma to brainstorm the plan and how we want the webpage to look
