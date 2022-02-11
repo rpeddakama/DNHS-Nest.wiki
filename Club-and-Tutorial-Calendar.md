@@ -1,3 +1,4 @@
+[General scum task with this wiki](https://github.com/rpeddakama/Tri-2-CSA-Project/issues/53)
 By: Rishi + Arnav
 
 Ideation:
@@ -15,3 +16,18 @@ PBL Connection:
 * Because our overall project, dnnest, is focused on creating a comprehensive resource for del norte students, we believe that a club/tutorial calendar is a useful resource
 * From hearing from other students and personal experience, it was very hard to find out about teacher tutorials and club meetings when we were in freshman year
 * Creating a calendar that incorporates all of this would allow students to ask questions to their teachers during tutorial and expand their learning outside by becoming more aware of clubs on campus
+
+Phase 1:
+* Create design
+* Use figma to construct a wireframe for overall design, look, and feel of this page
+* Research how to embed a calendar into a webpage using spring
+* Think about how to "gather data" on club meetings, tutorials, etc.
+
+Phase 2:
+* Begin coding - implement wireframe into project with css (raw and tailwind)
+* Possibly implement a dynamic CRUD database that contains info on the club meetings / tutorials.
+* Ask around for feedback from other teams
+
+Phase 3:
+* Final touches - improve design, account for bugs, final feedback
+* Test it out in the real environment by providing it to students.
