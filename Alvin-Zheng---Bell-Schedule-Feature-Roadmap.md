@@ -29,3 +29,7 @@ Phase 3 will be focused on making a pleasing and easy to understand user interfa
 3. Polish and deploy project onto AWS.
 
 # MVC Development Log
+
+DNHS Main: uvm7vigoud9i452s81l8n6u4pk@group.calendar.google.com
+PUSD Main: ilvea2g7am13gdvdl15q3qj8ig@group.calendar.google.com
+ICS: https://www.google.com/calendar/ical/*****ID*****/public/full.ics
