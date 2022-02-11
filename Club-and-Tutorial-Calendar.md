@@ -12,6 +12,6 @@ Creative/Technical Plans:
 * Figure out a way for the calendar to easily be updated based on the entries in the database
 
 PBL Connection:
-* Because our overall project, dnnest, is focused on creating a comprehensive resource for del norte students, we believe that a club/tutorial calendar is a useful resource.
-* From hearing from other students and personal experience, it was very hard to find out about teacher tutorials and club meetings when I was in freshman year.
-* Creating a calendar that incorporates all of this would allow students to ask questions to their teachers during tutorial and expand their learning outside by becoming more aware of clubs on campus.
+* Because our overall project, dnnest, is focused on creating a comprehensive resource for del norte students, we believe that a club/tutorial calendar is a useful resource
+* From hearing from other students and personal experience, it was very hard to find out about teacher tutorials and club meetings when we were in freshman year
+* Creating a calendar that incorporates all of this would allow students to ask questions to their teachers during tutorial and expand their learning outside by becoming more aware of clubs on campus
