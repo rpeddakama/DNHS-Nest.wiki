@@ -8,3 +8,5 @@ Technical Plans:
 * A database can be used in order to store all of this information that people upload onto the website
 * Ideally, Google Calendar will be able to be embedded into the website in order to easily organize all of the timings and calendar information
 * We will use Figma to brainstorm the plan and how we want the webpage to look
+* The inputs will be visually pleasing and easy to use because if many people are going to come to view the site, it has to be easy to understand and this process should be seamless
+* Figure out a way for the calendar to easily be updated based on the entries in the database
