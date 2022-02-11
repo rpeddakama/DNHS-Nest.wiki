@@ -10,3 +10,8 @@ Creative/Technical Plans:
 * We will use Figma to brainstorm the plan and how we want the webpage to look
 * The inputs will be visually pleasing and easy to use because if many people are going to come to view the site, it has to be easy to understand and this process should be seamless
 * Figure out a way for the calendar to easily be updated based on the entries in the database
+
+PBL Connection:
+* Because our overall project, dnnest, is focused on creating a comprehensive resource for del norte students, we believe that a club/tutorial calendar is a useful resource.
+* From hearing from other students and personal experience, it was very hard to find out about teacher tutorials and club meetings when I was in freshman year.
+* Creating a calendar that incorporates all of this would allow students to ask questions to their teachers during tutorial and expand their learning outside by becoming more aware of clubs on campus.
