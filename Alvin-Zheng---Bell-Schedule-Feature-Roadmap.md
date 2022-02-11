@@ -1,3 +1,7 @@
+# Design Roadmap/Plan
+
+Feature incorporates with PBL project as an additional source of information for students to use, specifically bell scheduled information which many students often don't have memorized. Thus, this fits with the overall theme of DN Nest, as a hub of information for Del Norte students.
+
 ## Phase 1 MVP Delivery
 
 Phase 1 will be focused on delivery a webpage that will display to the user the schedule of a manually inputted day, based on a database of bell schedules, as well as additional helpful information such as how much time is left in a period, and how much time until the end of the day.
@@ -24,5 +28,4 @@ Phase 3 will be focused on making a pleasing and easy to understand user interfa
 2. Connect URL of finished webpage to main PBL page, both on the home page and navbar.
 3. Polish and deploy project onto AWS.
 
-
-Feature incorporates with PBL project as an additional source of information for students to use, specifically bell scheduled information which many students often don't have memorized. Thus, this fits with the overall theme of DN Nest, as a hub of information for Del Norte students.
+# MVC Development Log
