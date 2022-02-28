@@ -4,6 +4,11 @@ Why do teachers all plan their exams on the same day? They don't have to if they
 ## Ideation
 I want to create a calendar where teachers can put exam dates and see exams for other classes. I believe that, if they actually know when other classes have tests, they will not plan tests on the same day. Hopefully, this can decrease stress among Del Norte students.
 
+## Usage
+Simply input all information to the form located at [dnhsnest.tk/exams](https://dnhsnest.tk/exams) and the exam will show up on the calendar.
+
+![image](https://user-images.githubusercontent.com/39575185/155989451-1cedb20c-e393-48ef-b56a-27757fe377a6.png)
+
 ## Phases
 > Three weeks, three phases.
 
